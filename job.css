@@ -1,0 +1,40 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+}
+
+.container {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 600px;
+}
+
+input {
+    padding: 8px;
+    margin: 5px;
+    width: 60%;
+}
+
+button {
+    padding: 8px 15px;
+    background: #1e3c72;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #16305c;
+}
+
+.job-card {
+    background: #f2f2f2;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 8px;
+}
